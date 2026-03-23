@@ -1,0 +1,52 @@
+:root {
+    --gold: #d4af37;
+    --dark-bg: #121212;
+    --card-bg: #1e1e1e;
+    --text: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background: var(--dark-bg); color: var(--text); }
+.container { max-width: 1200px; margin: auto; padding: 0 20px; }
+
+header { padding: 20px 0; border-bottom: 1px solid #333; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 28px; font-weight: bold; }
+.logo span { color: var(--gold); }
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-right: 25px; }
+nav ul li a { color: #ccc; text-decoration: none; transition: 0.3s; }
+nav ul li a:hover { color: var(--gold); }
+
+.contact-btn { background: var(--gold); border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; }
+
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.search-bar { margin-top: 30px; display: flex; gap: 10px; justify-content: center; }
+.search-bar input { padding: 15px; width: 300px; border-radius: 5px; border: none; }
+.search-bar button { padding: 15px 30px; background: var(--gold); border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+
+.section-title { margin: 40px 0; font-size: 32px; text-align: center; }
+
+.cars-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 50px; }
+.car-card { background: var(--card-bg); border-radius: 15px; overflow: hidden; transition: 0.3s; border: 1px solid #333; }
+.car-card:hover { transform: translateY(-10px); border-color: var(--gold); }
+
+.car-img img { width: 100%; height: 200px; object-fit: cover; }
+.car-info { padding: 20px; }
+.specs { margin: 15px 0; display: flex; justify-content: space-between; font-size: 14px; color: #aaa; }
+.price { font-size: 24px; font-weight: bold; color: var(--gold); margin-bottom: 15px; }
+
+.details-btn { width: 100%; padding: 12px; background: transparent; border: 1px solid var(--gold); color: var(--gold); border-radius: 5px; cursor: pointer; transition: 0.3s; }
+.details-btn:hover { background: var(--gold); color: #000; }
+
+footer { text-align: center; padding: 40px; border-top: 1px solid #333; color: #666; }
